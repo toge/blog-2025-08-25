@@ -2,5 +2,6 @@
   "dependencies": [
     "fmt",
     "quill"
-  ]
+  ],
+  "builtin-baseline": "40e3fc79b577f7f60955249d249d85b54057d4a4"
 }
